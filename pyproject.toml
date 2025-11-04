@@ -1,0 +1,40 @@
+#=== pyproject.toml ===
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cnn-classifier"
+version = "0.1.0"
+description = "A Convolutional Neural Network image classification project"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Juges Debnath", email = "jugesdebnath7@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "opencv-python==4.9.0.80",
+    "numpy==1.26.4",
+    "pillow",
+    "torch",
+    "torchvision"
+]
+
+[project.urls]
+Homepage = "https://github.com/jugesdebnath7/cnn-image-classifier-2"
+"Bug Tracker" = "https://github.com/jugesdebnath7/cnn-image-classifier-2/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "black>=24.0",
+    "isort>=6.0",
+    "mypy>=1.5",
+    "notebook>=7.0"
+]
